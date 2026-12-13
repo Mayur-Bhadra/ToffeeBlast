@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Toffee Blast: Match 3 Puzzle</title>
+  <meta name="description" content="Toffee Blast is a sweet match-3 puzzle game for Android with endless levels, 150 worlds and Babloo the monkey. Plays offline.">
+  <link rel="icon" type="image/png" href="icon.png">
+  <style>
+    :root {
+      --pink: #FF6FB5;
+      --purple: #9D4EDD;
+      --deep: #3C096C;
+      --ink: #2B1240;
+      --card: rgba(255, 255, 255, 0.94);
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; }
+    body {
+      font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--ink);
+      background: linear-gradient(160deg, var(--pink) 0%, var(--purple) 55%, var(--deep) 100%);
+      background-attachment: fixed;
+      min-height: 100vh;
+      line-height: 1.6;
+    }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 32px 20px 24px; }
+
+    header.hero { text-align: center; color: #fff; padding: 24px 0 36px; }
+    .hero img {
+      width: 132px; height: 132px; border-radius: 30px;
+      box-shadow: 0 14px 40px rgba(60, 9, 108, 0.45);
+    }
+    .hero h1 {
+      font-size: clamp(2.2rem, 6vw, 3.4rem); margin: 18px 0 4px;
+      letter-spacing: 0.5px; text-shadow: 0 4px 18px rgba(60, 9, 108, 0.4);
+    }
+    .hero .tag { font-size: 1.15rem; margin: 0 0 26px; opacity: 0.95; }
+    .btn {
+      display: inline-block; text-decoration: none; font-weight: 700;
+      background: #fff; color: var(--deep);
+      padding: 14px 28px; border-radius: 999px;
+      box-shadow: 0 8px 24px rgba(60, 9, 108, 0.35);
+      transition: transform .15s ease, box-shadow .15s ease;
+    }
+    .btn:hover { transform: translateY(-2px); box-shadow: 0 12px 28px rgba(60, 9, 108, 0.45); }
+    .btn small { display: block; font-weight: 500; font-size: .75rem; color: #7a5a92; }
+
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; }
+    .card {
+      background: var(--card); border-radius: 20px; padding: 22px 22px 18px;
+      box-shadow: 0 10px 30px rgba(60, 9, 108, 0.18);
+    }
+    .card .emoji { font-size: 1.9rem; line-height: 1; }
+    .card h2 { font-size: 1.12rem; margin: 10px 0 6px; color: var(--deep); }
+    .card p { margin: 0; font-size: .97rem; }
+
+    section.about { margin-top: 18px; }
+    section.about .card h2 { font-size: 1.3rem; }
+    section.about ul { margin: 8px 0 0; padding-left: 20px; }
+
+    footer { text-align: center; color: #fff; padding: 30px 0 12px; font-size: .95rem; }
+    footer a { color: #fff; font-weight: 600; }
+    footer .links a { margin: 0 10px; }
+    footer p { margin: 6px 0; opacity: .95; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <img src="icon.png" alt="Toffee Blast app icon" width="132" height="132">
+      <h1>Toffee Blast</h1>
+      <p class="tag">Match 3 Puzzle · Swap, match and blast your way through a world of sweets!</p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.toffeeblast.game">
+        ▶ Get it on Google Play
+        <small>Android</small>
+      </a>
+    </header>
+
+    <main>
+      <div class="grid">
+        <div class="card">
+          <div class="emoji">🍬</div>
+          <h2>Nine glossy sweets</h2>
+          <p>The pink wrapped toffee, macarons, star gummies, pista barfi, kulfi and more, with cute faces that follow your finger.</p>
+        </div>
+        <div class="card">
+          <div class="emoji">💥</div>
+          <h2>Big blasts</h2>
+          <p>Make striped, wrapped and colour-bomb candies, then swap two together for a bigger explosion.</p>
+        </div>
+        <div class="card">
+          <div class="emoji">🗺️</div>
+          <h2>Endless levels</h2>
+          <p>150 themed worlds, each with its own colours and music, and a boss battle against the Sugar Goblin at the end.</p>
+        </div>
+        <div class="card">
+          <div class="emoji">🐒</div>
+          <h2>Meet Babloo</h2>
+          <p>Babloo the monkey guides you through every new obstacle: ice, honey, piñatas, countdown bombs and more.</p>
+        </div>
+        <div class="card">
+          <div class="emoji">🎁</div>
+          <h2>Daily fun</h2>
+          <p>Daily Challenge, Daily Spin, daily quests, a 7-day login calendar and treasure chests.</p>
+        </div>
+        <div class="card">
+          <div class="emoji">📴</div>
+          <h2>Plays offline</h2>
+          <p>No account needed. Your progress is saved on your phone. Available in English, हिन्दी, मराठी and ગુજરાતી.</p>
+        </div>
+      </div>
+
+      <section class="about">
+        <div class="card">
+          <h2>About the game</h2>
+          <p>Toffee Blast is free to play and supported by ads. It has no real-money purchases: coins are earned by playing or by watching an optional video.</p>
+          <ul>
+            <li>How we handle data: read our <a href="privacy-policy.html">Privacy Policy</a>.</li>
+            <li>Questions or feedback: <a href="mailto:mayurbhanushali238@gmail.com">mayurbhanushali238@gmail.com</a></li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p class="links">
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="mailto:mayurbhanushali238@gmail.com">Contact</a>
+      </p>
+      <p>© 2026 Mayur Bhadra · Toffee Blast</p>
+    </footer>
+  </div>
+</body>
+</html>
